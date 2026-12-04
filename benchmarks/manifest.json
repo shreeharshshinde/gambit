@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "samples": [
+    {
+      "id": "example-digital-01",
+      "file": "digital/chesscom_standard_01.png",
+      "category": "digital",
+      "groundTruthPlacement": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+      "expectedOrientation": "white",
+      "notes": "Replace with real test cases"
+    }
+  ]
+}
