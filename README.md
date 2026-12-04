@@ -10,6 +10,11 @@ Gambit is a local-first chess study and analysis platform designed to turn chess
 - Interactive manual correction and position metadata editing
 - Chess.com-compatible PGN export
 
+## Documentation
+- [`docs/architecture.md`](docs/architecture.md) — codebase map, design decisions, and the reasoning behind them
+- [`docs/phase1-spike-report.md`](docs/phase1-spike-report.md) — vision engine audit and benchmark results
+- [`benchmarks/README.md`](benchmarks/README.md) — test dataset rules
+
 ## Status
 - [ ] Phase 1: Vision engine spike & benchmark (`docs/phase1-spike-report.md`)
 - [ ] Phase 2: Domain model, validation & interactive board editor
