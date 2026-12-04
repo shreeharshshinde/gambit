@@ -30,6 +30,8 @@ benchmarks/images/**
 # Downloaded ML weights & WASM binaries (fetch via setup script or npm)
 public/models/*.onnx
 public/models/*.wasm
+public/ort/*
+!public/ort/.gitkeep
 
 # Local benchmark run outputs
 benchmarks/results/*.json
